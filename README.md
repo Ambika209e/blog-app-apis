@@ -60,4 +60,4 @@ The application allows users to create and manage blog posts, upload images, add
 - Provides clear endpoint definitions, request/response formats, and authentication details  
 - Helps developers easily understand and test APIs  
 
-Access Swagger UI at:
+
